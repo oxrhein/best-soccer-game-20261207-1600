@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SALTWIND ROVERS — 7-Match Harbour Cup</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #082f49;
+    color: #f8fafc;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  h1 {
+    font-size: 20px;
+    margin: 14px 0 4px;
+    letter-spacing: 1px;
+  }
+  p.sub {
+    margin: 0 0 12px;
+    color: #bae6fd;
+    font-size: 14px;
+  }
+  #game {
+    background: #15803d;
+    border: 3px solid #0c4a6e;
+    border-radius: 6px;
+    max-width: 96vw;
+    height: auto;
+  }
+  .help {
+    margin: 12px 0 20px;
+    color: #bae6fd;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
+  }
+  .help b { color: #facc15; }
+</style>
+</head>
+<body>
+<h1>SALTWIND ROVERS — 7-Match Harbour Cup</h1>
+<p class="sub">11v11 &middot; 4 formations &middot; rain, extra time &amp; penalties &middot; win seven ties, lift the cup</p>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="help">
+  <b>WASD / arrows</b> move &nbsp;·&nbsp; <b>Space / left-click</b> pass &nbsp;·&nbsp; <b>K / right-click</b> shoot<br>
+  <b>Shift</b> sprint (drains stamina) &nbsp;·&nbsp; <b>Space</b> tackle when defending &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute<br>
+  Penalties: move the mouse to aim, click to shoot — watch the power bar.
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
